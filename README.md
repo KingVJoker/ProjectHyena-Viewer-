@@ -148,11 +148,13 @@ Project Hyena builds on Windows with Visual Studio and CMake, the same way as Fi
 
 ## How this was made
 
-Project Hyena is a project by **KingVJoker (Mr. J)**, who leads it, decides what it should be, and tests and releases every build.
+I'm **KingVJoker (Mr. J)**, and Project Hyena is my project. I came up with the idea, I decide what the viewer should be and how it should look and feel, and I test every build myself before anything is released.
 
-**Claude**, an AI assistant made by Anthropic, works alongside him as a development partner. It helps with the code, with tracking down and fixing problems, and with refining the documentation and the look of this page so the project is sharp and ready for GitHub. The direction and the final decisions are Mr. J's, and the AI helps carry them out.
+I don't do it alone. I work alongside **Claude**, an AI assistant made by Anthropic. Together we go through the viewer step by step: Claude helps me fix problems, track down issues, and refine and improve everything the project needs, from the code and the installer to the documentation and this page. It also helped me get everything ready to be released on GitHub.
 
-None of this would exist without the people behind **Firestorm** and the **Second Life viewer** that it is built on.
+The AI assists, and I make the decisions. The direction, the testing and the final call on what ships are mine.
+
+None of this would exist without the people behind **Firestorm** and the **Second Life viewer** that it is built on. Thank you to all of them.
 
 ## Credits and license
 
