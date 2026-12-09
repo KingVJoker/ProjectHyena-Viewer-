@@ -25,9 +25,9 @@
 ## Screenshots
 
 <p align="center">
-  <img src="docs/images/login.png" alt="Project Hyena login screen" width="32%">
-  <img src="docs/images/mfa.png" alt="Project Hyena multi-factor authentication screen" width="32%">
-  <img src="docs/images/inworld.png" alt="Project Hyena in-world" width="32%">
+  <img src="https://github.com/user-attachments/assets/c51c7d48-ebc3-400a-bbb8-1db08104c830" alt="Project Hyena login screen" width="32%">
+  <img src="https://github.com/user-attachments/assets/08ff216d-8db7-4312-8f01-8dbc87a8d042" alt="Project Hyena multi-factor authentication screen" width="32%">
+  <img src="https://github.com/user-attachments/assets/55bae380-b5a7-452c-a53c-ab0201645ec0" alt="Project Hyena in-world" width="32%">
 </p>
 <p align="center">
   <i>Login screen &nbsp;|&nbsp; Multi-factor authentication screen &nbsp;|&nbsp; In-world</i>
