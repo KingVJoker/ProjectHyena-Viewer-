@@ -95,7 +95,7 @@ GitHub is a website where software projects keep their code, their downloads, an
 | I want to... | Click here |
 |---|---|
 | **Download the viewer** | [Releases page](https://github.com/KingVJoker/ProjectHyena-Viewer-/releases). Open the newest release, scroll to **Assets**, and click the file ending in `_Setup.exe`. |
-| **Report a bug** | [Report a bug]([https://github.com/KingVJoker/ProjectHyena-Viewer-/issues/new/choose](https://github.com/KingVJoker/ProjectHyena-Viewer-/issues/new?template=bug_report.yml)). Pick **Bug report** and fill in the form. |
+| **Report a bug** | [Report a bug]([https://github.com/KingVJoker/ProjectHyena-Viewer-/issues/new?template=bug_report.yml]). Pick **Bug report** and fill in the form. |
 | **Share an idea** | [Share an idea](https://github.com/KingVJoker/ProjectHyena-Viewer-/issues/new/choose). Pick **Feature request** and tell us what you would like to see. |
 | **See what others reported** | [Open issues](https://github.com/KingVJoker/ProjectHyena-Viewer-/issues) |
 
