@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="indra/newview/skins/default/textures/hyena_logo.png" alt="Project Hyena" width="180">
+  <img src="hyena_logo.png" alt="Project Hyena" width="180">
 </p>
 
 <h1 align="center">Project Hyena Viewer</h1>
