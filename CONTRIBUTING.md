@@ -1,4 +1,4 @@
-Contributing to Project Hyena
+# Contributing to Project Hyena
 
 Thank you for your interest in Project Hyena!
 The project is still in an early alpha stage, so accepting outside contributions is not our main focus right now. That said, we will never turn away anyone who wants to help. If you would like to contribute, you are welcome to, and your help is truly appreciated.
